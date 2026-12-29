@@ -1,0 +1,2 @@
+# Ember & Oak
+Use a fresh local WordPress installation with PHP 8.2+. Copy ember-menu to wp-content/plugins and ember-oak to wp-content/themes. Activate the Ember Menu plugin first, then the theme. The plugin seeds fictional dishes. Edit dishes under Dinner menu with the price and course custom fields. Check simulated bookings under Demo reservations. No payments, notifications or real availability checks.
